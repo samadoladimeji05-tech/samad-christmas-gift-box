@@ -1,0 +1,92 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-image:
+    url("/Samad Christmas Gift Box/13C58EB3-558C-42D7-8AC9-567035022F6A.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: #064e27;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 500px;
+  margin: 20px auto;
+  background: rgba(255,255,255,0.50);
+  color: black;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+h1 {
+  color: #c00000;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #08752d;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.6;
+  margin: 12px 0;
+}
+
+.gift-box {
+  font-size: 80px;
+  margin: 20px 0;
+}
+
+h3 {
+  color: #c00000;
+  margin: 22px 0 12px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+textarea {
+  height: 100px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #c00000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.footer {
+  color: #08752d;
+  font-weight: bold;
+  margin-top: 25px;
+}
